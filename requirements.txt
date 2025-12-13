@@ -1,0 +1,9 @@
+# Versions this repo was last tested with (Python 3.12, CPU). Training ran on Kaggle T4 GPUs.
+torch==2.14.1
+numpy==2.5.3
+scipy==1.18.1
+mediapipe==1.0.1
+av==19.0.1
+opencv-python==5.0.0.93
+matplotlib==3.11.2
+tqdm==4.70.1

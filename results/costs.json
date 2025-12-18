@@ -1,0 +1,43 @@
+{
+ "raw": {
+  "in_channels": 3,
+  "preprocess_ms_per_window": 0.7899721000285354,
+  "input_bytes_per_window": 1966080,
+  "params": 279809,
+  "preprocess_x_vs_raw": 1.0,
+  "bandwidth_x_vs_raw": 1.0,
+  "params_delta_vs_raw": 0
+ },
+ "tn": {
+  "in_channels": 3,
+  "preprocess_ms_per_window": 2.68088293329735,
+  "input_bytes_per_window": 1966080,
+  "params": 279809,
+  "preprocess_x_vs_raw": 3.393642551680637,
+  "bandwidth_x_vs_raw": 1.0,
+  "params_delta_vs_raw": 0
+ },
+ "bank": {
+  "in_channels": 12,
+  "preprocess_ms_per_window": 11.011510733320998,
+  "input_bytes_per_window": 7864320,
+  "params": 287585,
+  "preprocess_x_vs_raw": 13.939113460998485,
+  "bandwidth_x_vs_raw": 4.0,
+  "params_delta_vs_raw": 7776
+ },
+ "tnbank": {
+  "in_channels": 12,
+  "preprocess_ms_per_window": 13.757092133406939,
+  "input_bytes_per_window": 7864320,
+  "params": 287585,
+  "preprocess_x_vs_raw": 17.41465569848607,
+  "bandwidth_x_vs_raw": 4.0,
+  "params_delta_vs_raw": 7776
+ },
+ "_dilation_is_free": {
+  "(1, 1, 1, 1)": 279809,
+  "(1, 2, 3, 4)": 279809,
+  "(1, 2, 4, 8)": 279809
+ }
+}

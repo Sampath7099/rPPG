@@ -1,0 +1,80 @@
+{
+ "narrow          1 patch": {
+  "in_channels": 3,
+  "params": 279809,
+  "gmacs_per_window": 4.10518528,
+  "preprocess_ms": 0.590533001741278,
+  "inference_ms_cpu": 76.86480450138333,
+  "latency_ms": 77.45533750312461,
+  "input_bytes": 1966080,
+  "peak_activation_mb": 20.97152,
+  "realtime_streams_per_cpu": 68.85688585526054,
+  "latency_x_vs_paid": 1.1604825102894962,
+  "bandwidth_x_vs_paid": 4.0
+ },
+ "clean+wide-free 1 patch": {
+  "in_channels": 3,
+  "params": 279809,
+  "gmacs_per_window": 4.10518528,
+  "preprocess_ms": 1.536457000838709,
+  "inference_ms_cpu": 78.52906349944533,
+  "latency_ms": 80.06552050028404,
+  "input_bytes": 1966080,
+  "peak_activation_mb": 20.97152,
+  "realtime_streams_per_cpu": 66.61211093125176,
+  "latency_x_vs_paid": 1.1226500988103527,
+  "bandwidth_x_vs_paid": 4.0
+ },
+ "clean+wide-free 3 patch": {
+  "in_channels": 9,
+  "params": 284993,
+  "gmacs_per_window": 4.95453184,
+  "preprocess_ms": 8.84628450148739,
+  "inference_ms_cpu": 74.3135960019572,
+  "latency_ms": 83.15988050344458,
+  "input_bytes": 5898240,
+  "peak_activation_mb": 20.97152,
+  "realtime_streams_per_cpu": 64.13348962318939,
+  "latency_x_vs_paid": 1.0808765471617414,
+  "bandwidth_x_vs_paid": 1.3333333333333333
+ },
+ "clean+wide-PAID 1 patch": {
+  "in_channels": 12,
+  "params": 287585,
+  "gmacs_per_window": 5.37920512,
+  "preprocess_ms": 9.459201000936446,
+  "inference_ms_cpu": 80.42636350000976,
+  "latency_ms": 89.8855645009462,
+  "input_bytes": 7864320,
+  "peak_activation_mb": 20.97152,
+  "realtime_streams_per_cpu": 59.33470366398144,
+  "latency_x_vs_paid": 1.0,
+  "bandwidth_x_vs_paid": 1.0
+ },
+ "SEPARABLE        1 patch": {
+  "in_channels": 3,
+  "params": 34433,
+  "gmacs_per_window": 0.53429248,
+  "preprocess_ms": 1.6207354983635014,
+  "inference_ms_cpu": 82.23894099864992,
+  "latency_ms": 83.85967649701342,
+  "input_bytes": 1966080,
+  "peak_activation_mb": 20.97152,
+  "realtime_streams_per_cpu": 63.598305599512706,
+  "latency_x_vs_paid": 1.071856800021729,
+  "bandwidth_x_vs_paid": 4.0
+ },
+ "SEPARABLE        3 patch": {
+  "in_channels": 9,
+  "params": 35009,
+  "gmacs_per_window": 0.62866432,
+  "preprocess_ms": 8.14037150121294,
+  "inference_ms_cpu": 88.00498500022513,
+  "latency_ms": 96.14535650143807,
+  "input_bytes": 5898240,
+  "peak_activation_mb": 20.97152,
+  "realtime_streams_per_cpu": 55.4715643833882,
+  "latency_x_vs_paid": 0.9348924146908931,
+  "bandwidth_x_vs_paid": 1.3333333333333333
+ }
+}
